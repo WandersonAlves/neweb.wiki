@@ -23,3 +23,11 @@
 
 1. Escolha um local para salvar o projeto e use o comando `git clone git@github.com:WandersonAlves/neweb.git`
 2. Se tudo der certo, o NEW.EB/ vai estar no diretorio selecionado.
+
+# Instalando dependencias
+
+As dependencias foram removidas de `res/js/vendor/` e agora é necessario usar o bower.js
+
+1. Caso não possua o bower, instalar o node.js em https://nodejs.org/en/
+2. Depois de instalado rodar o comando `npm install bower`
+3. Depois do bower instalado, usar o comando `bower install` que suas dependências serão usadas
