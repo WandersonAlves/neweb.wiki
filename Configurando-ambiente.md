@@ -26,7 +26,7 @@
 
 # Instalando dependencias
 
-As dependencias foram removidas de `res/js/vendor/` e agora é necessario usar o bower.js (somente o responsiveslides.js ficou lá pois: não encontrei no bower)
+As dependencias foram removidas de `res/js/vendor/` e agora é necessario usar o bower.js
 
 1. Caso não possua o bower, instalar o node.js em https://nodejs.org/en/
 2. Depois de instalado rodar o comando `npm install bower`
